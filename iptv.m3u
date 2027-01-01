@@ -1,30 +1,39 @@
-#EXTM3U
-
+#EXTM3U url-tvg="https://epg.io.vn/epgu.xml, https://epg.blaosolar.vn/schedule/epg.xml, https://clickconcac.quanlehong539.workers.dev/epg.xml, https://traceurban.quanlehong539.workers.dev/epg.xml, https://vovsonata.quanlehong539.workers.dev/epg.xml, https://nhkworldschedule.quanlehong539.workers.dev/epg.xml" tvg-shift=0 cache=500 deinterlace=1 aspect-ratio=16:9 m3uautoload=1
 # --- NHÓM KÊNH QUỐC GIA (VTV) ---
-#EXTINF:-1 tvg-id="VTV1.vn@HD" group-title="VTV",VTV1
+#EXTINF:-1 tvg-id="vtv1hd" group-title="VTV",VTV1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Chromecast HD Build/UTTC.250917.004; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.177 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=2
-#EXTINF:-1 tvg-id="VTV2.vn@HD" group-title="VTV",VTV2
-https://dethich.pw/vtv2/index.m3u8
-#EXTINF:-1 tvg-id="VTV3.vn@HD" group-title="VTV",VTV3
-https://dethich.pw/vtv3/index.m3u8
-#EXTINF:-1 tvg-id="VTV4.vn@HD" group-title="VTV",VTV4
-https://dethich.pw/vtv4/index.m3u8
-#EXTINF:-1 tvg-id="VTV5.vn@HD" group-title="VTV",VTV5
-https://dethich.pw/vtv5/index.m3u8
+#EXTINF:-1 tvg-id="vtv2hd" group-title="VTV",VTV2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Chromecast HD Build/UTTC.250917.004; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.177 Mobile Safari/537.36
+https://flive-llc.fptplay53.net/live/media/vtv2/live247-hls-avc-192/vtv2.m3u8
+#EXTINF:-1 tvg-id="vtv3hd" group-title="VTV",VTV3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Chromecast HD Build/UTTC.250917.004; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.177 Mobile Safari/537.36
+https://flive-llc.fptplay53.net/live/media/vtv3/live247-hls-avc-192/vtv3.m3u8
+#EXTINF:-1 tvg-id="vtv4hd" group-title="VTV",VTV4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Chromecast HD Build/UTTC.250917.004; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.177 Mobile Safari/537.36
+https://flive-llc.fptplay53.net/live/media/vtv4/live247-hls-avc-192/vtv4.m3u8
+#EXTINF:-1 tvg-id="vtv5hd" group-title="VTV",VTV5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Chromecast HD Build/UTTC.250917.004; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.177 Mobile Safari/537.36
+https://flive-llc.fptplay53.net/live/media/vtv5/live247-hls-avc-192/vtv5.m3u8
 #EXTINF:-1 tvg-id="VTV5TayNamBo.vn@HD" group-title="VTV",VTV5 Tay Nam Bo HD
-https://dethich.pw/vtv5tnb/index.m3u8
+https://flive-llc.fptplay53.net/live/media/vtv5tnb/live247-hls-avc-192/vtv5tnb.m3u8
 #EXTINF:-1 tvg-id="VTV5TayNguyen.vn@HD" group-title="VTV",VTV5 Tay Nguyen HD
 http://dethich.pw/vtv5tn/index.m3u8
-#EXTINF:-1 tvg-id="VTV6.vn@HD" group-title="VTV",VTV6
-https://dethich.pw/vtv6/index.m3u8
-#EXTINF:-1 tvg-id="VTV7.vn@HD" group-title="VTV",VTV7
-https://dethich.pw/vtv7/index.m3u8
-#EXTINF:-1 tvg-id="VTV8.vn@HD" group-title="VTV",VTV8
-https://dethich.pw/vtv8/index.m3u8
-#EXTINF:-1 tvg-id="VTV9.vn@HD" group-title="VTV",VTV9
-https://dethich.pw/vtv9/index.m3u8
-#EXTINF:-1 tvg-id="VTV10.vn@HD" group-title="VTV",VTV10
-https://dethich.pw/vtv10/index.m3u8
+#EXTINF:-1 tvg-id="vtv6hd" group-title="VTV",VTV6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Chromecast HD Build/UTTC.250917.004; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.177 Mobile Safari/537.36
+https://flive-llc.fptplay53.net/live/media/vtv6/live247-hls-avc-192/vtv6.m3u8
+#EXTINF:-1 tvg-id="vtv7hd" group-title="VTV",VTV7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Chromecast HD Build/UTTC.250917.004; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.177 Mobile Safari/537.36
+https://flive-llc.fptplay53.net/live/media/vtv7/live247-hls-avc-192/vtv7.m3u8
+#EXTINF:-1 tvg-id="vtv8hd" group-title="VTV",VTV8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Chromecast HD Build/UTTC.250917.004; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.177 Mobile Safari/537.36
+https://flive-llc.fptplay53.net/live/media/vtv8/live247-hls-avc-192/vtv8.m3u8
+#EXTINF:-1 tvg-id="vtv9hd" group-title="VTV",VTV9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Chromecast HD Build/UTTC.250917.004; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.177 Mobile Safari/537.36
+https://flive-llc.fptplay53.net/live/media/vtv9/live247-hls-avc-192/vtv9.m3u8
+#EXTINF:-1 tvg-id="vtv10hd" group-title="VTV",VTV10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Chromecast HD Build/UTTC.250917.004; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.177 Mobile Safari/537.36
+https://flive-llc.fptplay53.net/live/media/vtv10/live247-hls-avc-192/vtv10.m3u8
 
 # --- NHÓM KÊNH THIẾT YẾU QUỐC GIA ---
 #EXTINF:-1 tvg-id="QPVN.vn@HD" group-title="Thiết yếu",QPVN
